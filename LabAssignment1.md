@@ -1,10 +1,12 @@
 Q1:
+
 **Objective:** To verify password entered by the user against the rules  
 **Features:** password should follow the below rules
 * Not less than 6 characters and not more than 16 characters
 * Contain at least one uppercase and one lowercase letter
 * Contain at least one number
 * Contains at least one special character from the [$@!*] 
+
 **Input/output Screenshots:**
  <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/1.JPG">
 
