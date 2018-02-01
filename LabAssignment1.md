@@ -1,4 +1,4 @@
-Q1:
+**Question 1:**
 
 **Objective:** To verify password entered by the user against the rules  
 **Features:** password should follow the below rules
@@ -24,7 +24,7 @@ Q1:
 * https://stackoverflow.com/questions/41117733/validation-a-password-python
 * https://codereview.stackexchange.com/questions/165187/password-checker-in-python
 
-Q2:
+**Question 2:**
 
 **Objective:** To display middle word, longest word and reverse each word in the sentence and print all words  
 
@@ -49,7 +49,7 @@ Q2:
 * https://stackoverflow.com/questions/18078595/how-do-i-reverse-each-word-in-a-string-but-in-the-same-sentence-order?noredirect=1&lq=1
 * https://stackoverflow.com/questions/32833575/how-to-find-the-longest-word-in-python
 
-Q3:
+**Question 3:**
 
 **Objective:** To find a triplet from a given list of numbers which will result in zero when triplets are added. 
 
@@ -74,7 +74,7 @@ Q3:
 * https://www.geeksforgeeks.org/find-triplets-array-whose-sum-equal-zero/
 
 
-Q4:
+**Question 4:**
 
 **Objective:**  To find students common in both classes and also to print students not common in both classes
 
