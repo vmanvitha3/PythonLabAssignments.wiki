@@ -8,6 +8,7 @@ Q1:
 **Input/output Screenshots:**
  <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/1.JPG">
 **Implementation with code snippet:**
+
 * I have used while loop to keep asking the user to enter password till he types a right one.
 <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/Code_1.JPG">
 
@@ -19,7 +20,7 @@ Q1:
 
 Q2:
 
-**Objective: ** To display middle word, longest word and reverse each word in the sentence and print all words  
+**Objective:** To display middle word, longest word and reverse each word in the sentence and print all words  
 **Features:** It has 3 functions. They will complete our objectives
 Input/output Screenshots:
 
@@ -63,6 +64,7 @@ Q4:
 <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/4_1.JPG">
 
 **Implementation of code snippet:**
+
 * I have created two files which contain student names from Python and web application class.
 Python Student List						WebApplication Student List
 <img src=""> 				                        <img src="">
@@ -70,6 +72,7 @@ Python Student List						WebApplication Student List
 * I used loops and conditions to compare each student with list of students from other class. If student is found in both classes, then added their name to commonList else added to uncommonList and displayed results. 
  <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/Code4.JPG">
 **References:**
+
 * https://stackoverflow.com/questions/29686952/nested-loops-to-determine-students-in-two-classes-both
 
 
