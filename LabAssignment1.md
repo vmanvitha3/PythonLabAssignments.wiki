@@ -18,6 +18,7 @@ Q1:
 
 * I have used if conditions and regular expressions (imported re to use re.search) to search if password meets minimum requirements of having an uppercase, lowercase, numbers and special characters.
  <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/Code1_1.JPG">
+
 **References:**
 
 * https://stackoverflow.com/questions/41117733/validation-a-password-python
@@ -63,6 +64,8 @@ Q3:
 * I have defined a function to find triplets and have three loops where the first loop will loop from the first element and goes on and leaves last two elements. The second loop will start from the second element depending on the n first loop and leaves the last element in the list. The last loop will depend on the second loop and ends at the last element. 
  
 <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/Code3_1.JPG">
+
+
 * We check if adding numbers from each loop will result in a zero if it does then it is a triplet else it doesn’t have one. It keeps looping for triplets till there are no numbers left.
  <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/Code3_2.JPG">
 
@@ -85,9 +88,9 @@ Q4:
 **Implementation of code snippet:**
 
 * I have created two files which contain student names from Python and web application class.
-Python Student List						WebApplication Student List
-<img src=""> 				                        <img src="">
+
 * I store names from each file into a different list and call function which finds common students in both classes.
+
 * I used loops and conditions to compare each student with list of students from other class. If student is found in both classes, then added their name to commonList else added to uncommonList and displayed results. 
  <img src="https://github.com/vmanvitha3/PythonLabAssignments/blob/master/LabAssignment1/Documentation/Screenshots/Code4.JPG">
 
