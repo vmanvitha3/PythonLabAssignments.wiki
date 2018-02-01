@@ -1,6 +1,6 @@
-### ## **Source Code Link:**
+**Source Code Link:**
 
-<img src="https://github.com/vmanvitha3/PythonLabAssignments/tree/master/LabAssignment1/Source">
+<img src="[code](https://github.com/vmanvitha3/PythonLabAssignments/tree/master/LabAssignment1/Source)">
 
 **Question 1:**
 
