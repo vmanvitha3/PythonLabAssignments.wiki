@@ -1,3 +1,7 @@
+### ## **Source Code Link:**
+
+<img src="https://github.com/vmanvitha3/PythonLabAssignments/tree/master/LabAssignment1/Source">
+
 **Question 1:**
 
 **Objective:** To verify password entered by the user against the rules  
