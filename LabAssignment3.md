@@ -1,11 +1,11 @@
-## Assignment3
+### Assignment3 Report
 
 
-## Source Code Links:
+### Source Code Links:
 
 <a href = "https://github.com/vmanvitha3/PythonLabAssignments/tree/master/LabAssignment3/Src/NLTK">NLTK Source Code Link</a>
 
-<a href = "https://github.com/vmanvitha3/PythonLabAssignments/tree/master/LabAssignment3/Src/Source">Other Code</a>
+<a href = "https://github.com/vmanvitha3/PythonLabAssignments/tree/master/LabAssignment3/Src/Source">Q1,Q2,Q3 codes</a>
 
 
 ## Q-1)
