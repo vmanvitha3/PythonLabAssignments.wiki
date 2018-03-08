@@ -1,4 +1,4 @@
-                                                  # Assignment 3
+                                         <h1>Assignment 3</h1>
 
 
 ## Source Code Links:
@@ -216,4 +216,3 @@ for i in bi_list:
 
 ## Q-4)
 In K Nearest neighbor’s algorithm, the value of k decides the complexity of the model. Usually, the model with k=1 will be more complex and k >>1 will be less complex. The complexity is determined by the decision boundaries of the groups. When k== 1 boundaries are not simple they are irregular and like patches. When k>>1 the decision boundaries are smoother and results in better model. But depending on the model and data, the k is increased until the cross-validation error is minimized.  
-
