@@ -10,7 +10,8 @@
 
 ## Q-1)
 
-**Objective:  **
+
+**Objective:**
 
 To model a prediction model using Linear Discriminant Analysis
 
